@@ -1,9 +1,11 @@
 1. Eleven kan anvende et objektorienteret programmeringssprog til at udarbejde
 konsolprogrammer, der indeholder flere klasser og er i overensstemmelse med OOP
 konceptet.
-
+Du opretter klasser som repræsenterer forskellige dele at dit program. Du kan så oprette objekter af klassen og metoder. KSRIV VIDERE
 
 2. Eleven har en grundlæggende viden om det valgte programmeringssprog/framework.
+
+
 3. Eleven kan definere og designe egne klasser.
 4. Eleven kan erklære og instantiere objekter.
 5. Eleven kan redegøre for typer af collections og kan udpege hensigtsmæssigt i forhold
