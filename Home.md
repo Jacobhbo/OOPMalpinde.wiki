@@ -32,15 +32,23 @@ person1.Age = 30;
 til et behov.
 
 ```
-List<int> numbers = new List<int>(); // Systems.Collections.Generic. Datastruktur for at gemme en samling af objekter. Samling af heltal med .Add() metoden
+List<int> numbers = new List<int>(); // Systems.Collections.Generic. Datastruktur i C# for at gemme en samling af objekter. Samling af heltal med .Add() metoden
 
-Dictionary<string, string> dictionary = new Dictionary<string, string>(); // Systems.Collections.Generic. 
-
+Dictionary<string, string> dictionary = new Dictionary<string, string>(); // Systems.Collections.Generic. Det er en datastruktur, der muliggør oprettelse af en sammenkobling mellem nøgler og værdier, hvor både nøgler og værdier er strenge.
 ```
 
 
 6. Eleven kan anvende en given kodestandard for det pågældende sprog.
+
+
 7. Eleven kan håndtere "exception handling".
+
+
 8. Eleven kan redegøre for OOP konceptet såsom indkapsling, polymorfi og arv.
+
+
 9. Eleven kan udarbejde en applikation som gør brug af OOP konceptet.
+
+
 10. Eleven kan implementere abstrakte klasser og metoder.
+
