@@ -39,6 +39,7 @@ Dictionary<string, string> dictionary = new Dictionary<string, string>(); // Sys
 
 
 6. Eleven kan anvende en given kodestandard for det pågældende sprog.
+Brug af PascalCase //
 
 
 7. Eleven kan håndtere "exception handling".
